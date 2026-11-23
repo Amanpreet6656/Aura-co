@@ -1,49 +1,98 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home Page | Aura & Co</title>
-    <link rel="stylesheet" href="css/index.css">
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
-        rel="stylesheet">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Page | Aura &amp; Co</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/index.css" />
 </head>
 
 <body>
-    <main>
-        <nav class="navbar">
-            <div class="nav-logo">Aura & Co.</div>
+    <header>
+        <nav class="navbar" aria-label="Primary">
+            <a class="nav-logo" href="index.html">Aura &amp; Co.</a>
             <div class="nav-links">
-                <a id="active-link" href="index.html">Home</a>
+                <a id="active-link" href="index.html" aria-current="page">Home</a>
                 <a href="about.html">About Us</a>
                 <a href="service.html">Services</a>
                 <a href="portfolio.html">Portfolio</a>
                 <a href="pricing.html">Pricing</a>
                 <a href="contact.html">Contact</a>
             </div>
-            <div class="nav-btn"><button>Get Started &rarr; </button>
+            <div class="nav-btn">
+                <button type="button">Get Started &rarr;</button>
             </div>
         </nav>
+    </header>
+
+    <main>
         <section class="hero">
             <div class="hero-content">
                 <div class="hero-outer">
                     <div class="hero-heading">
-                        <h1>Creating Impact,</h1>
-                        <h1>Together.</h1>
+                        <h1>
+                            Creating Impact,<br />
+                            Together.
+                        </h1>
                     </div>
                     <div class="hero-btns">
-                        <button>Explore Our Work</button>
-                        <button id="transparent-btn"> Watch Business
-                            Reel</button>
+                        <button type="button">Explore Our Work</button>
+                        <button type="button" id="transparent-btn">
+                            Watch Business Reel
+                        </button>
                     </div>
                 </div>
-                <div class="hero-img"><img src="assets/pictures/hero-team.webp" alt=""></div>
+                <div class="hero-img">
+                    <img src="assets/pictures/hero-team.webp"
+                        alt="Aura &amp; Co. team collaborating around a laptop in an office" />
+                </div>
             </div>
+        </section>
 
+        <section class="trusted-section" aria-labelledby="trusted-heading">
+            <div class="trusted-container">
+                <p id="trusted-heading" class="trusted-label">
+                    Trusted by industry leaders
+                </p>
+
+                <ul class="logo-row">
+                    <li class="logo-item">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                            <rect x="0" y="0" width="9" height="9" />
+                            <rect x="11" y="0" width="9" height="9" />
+                            <rect x="0" y="11" width="9" height="9" />
+                            <rect x="11" y="11" width="9" height="9" />
+                        </svg>
+                        <span>Microsoft</span>
+                    </li>
+
+                    <li class="logo-item">
+                        <span class="wordmark-bold">IBM</span>
+                    </li>
+
+                    <li class="logo-item">
+                        <span class="wordmark-serif">Forbes</span>
+                    </li>
+
+                    <li class="logo-item">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                            <circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2.5" />
+                            <circle cx="10" cy="10" r="3" />
+                        </svg>
+                        <span>Solstice</span>
+                    </li>
+
+                    <li class="logo-item">
+                        <span class="wordmark-tracked">MERIDIAN</span>
+                    </li>
+                </ul>
+            </div>
         </section>
     </main>
 </body>
