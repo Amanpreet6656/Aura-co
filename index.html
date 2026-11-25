@@ -1,100 +1,96 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Home Page | Aura &amp; Co</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet" />
-    <link rel="stylesheet" href="css/index.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura & Co. | Our Services</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <header>
-        <nav class="navbar" aria-label="Primary">
-            <a class="nav-logo" href="index.html">Aura &amp; Co.</a>
-            <div class="nav-links">
-                <a id="active-link" href="index.html" aria-current="page">Home</a>
-                <a href="about.html">About Us</a>
-                <a href="service.html">Services</a>
-                <a href="portfolio.html">Portfolio</a>
-                <a href="pricing.html">Pricing</a>
-                <a href="contact.html">Contact</a>
-            </div>
-            <div class="nav-btn">
-                <button type="button">Get Started &rarr;</button>
-            </div>
-        </nav>
-    </header>
+  
+  <header>
+    <a class="logo" href="index.html">Aura & Co.</a>
+    <nav aria-label="Main navigation">
+      <a href="#focus">About us</a>
+      <a href="#services">Services</a>
+    </nav>
+  </header>
 
-    <main>
-        <section class="hero">
-            <div class="hero-content">
-                <div class="hero-outer">
-                    <div class="hero-heading">
-                        <h1>
-                            Creating Impact,<br />
-                            Together.
-                        </h1>
-                    </div>
-                    <div class="hero-btns">
-                        <button type="button">Explore Our Work</button>
-                        <button type="button" id="transparent-btn">
-                            Watch Business Reel
-                        </button>
-                    </div>
-                </div>
-                <div class="hero-img">
-                    <img src="assets/pictures/hero-team.webp"
-                        alt="Aura &amp; Co. team collaborating around a laptop in an office" />
-                </div>
-            </div>
-        </section>
+  <main>
+    
+    <section class="intro">
+      <div>
+        <p>Our expertise</p>
+        <h1>Services We Provide to Empower Your Vision.</h1>
+        <a class="button" href="#services">Explore our services ↓</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=560" alt="People working together">
+    </section>
 
-        <section class="trusted-section" aria-labelledby="trusted-heading">
-            <div class="trusted-container">
-                <p id="trusted-heading" class="trusted-label">
-                    Trusted by industry leaders
-                </p>
+    
+    <div class="partners">
+      <p>Trusted by industry leaders</p>
+      <ul>
+        <li>Microsoft</li>
+        <li>IBM</li>
+        <li>Forbes</li>
+        <li>Walmart</li>
+      </ul>
+    </div>
 
-                <ul class="logo-row">
-                    <li class="logo-item">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-                            <rect x="0" y="0" width="9" height="9" />
-                            <rect x="11" y="0" width="9" height="9" />
-                            <rect x="0" y="11" width="9" height="9" />
-                            <rect x="11" y="11" width="9" height="9" />
-                        </svg>
-                        <span>Microsoft</span>
-                    </li>
+    
+    <section id="focus">
+      <div class="heading">
+        <p>What we focus on</p>
+        <h2>Our Strategic Focus</h2>
+      </div>
 
-                    <li class="logo-item">
-                        <span class="wordmark-bold">IBM</span>
-                    </li>
+      <div class="focus-box">
+        <div>
+          <p class="focus-message">We believe in the power of collaboration and innovation.</p>
+          <p>We bring strategy, design and technology together to help businesses grow.</p>
+        </div>
+        <ul>
+          <li>Growth Focused</li>
+          <li>Design Driven</li>
+          <li>Data Informed</li>
+        </ul>
+      </div>
+    </section>
 
-                    <li class="logo-item">
-                        <span class="wordmark-serif">Forbes</span>
-                    </li>
+    
+    <section id="services">
+      <div class="heading">
+        <p>Core services</p>
+        <h2>Our Services</h2>
+      </div>
 
-                    <li class="logo-item">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-                            <circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="2.5" />
-                            <circle cx="10" cy="10" r="3" />
-                        </svg>
-                        <span>Solstice</span>
-                    </li>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=560" alt="">
+          <h3>Creative Consulting</h3>
+          <p>Find a clear voice for your brand, from the first sketch to the final campaign.</p>
+        </article>
 
-                    <li class="logo-item">
-                        <span class="wordmark-tracked">MERIDIAN</span>
-                    </li>
-                </ul>
-            </div>
-        </section>
-    </main>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=560" alt="">
+          <h3>Digital Transformation</h3>
+          <p>Make everyday work easier with websites and digital tools that fit your team.</p>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=560" alt="">
+          <h3>Sustainable Strategies</h3>
+          <p>Plan practical ways to reduce waste and use your resources more carefully.</p>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=560" alt="">
+          <h3>Brand Growth</h3>
+          <p>Understand your audience and build a plan to reach more of the right people.</p>
+        </article>
+      </div>
+    </section>
+  </main>
 </body>
-
 </html>
